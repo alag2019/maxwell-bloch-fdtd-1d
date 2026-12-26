@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Maxwell-Bloch laser simulator (1D FDTD)"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Alagappan"
+      given-names: "G."
+  title: "Slow Scale Maxwell – Bloch Equations for Active Photonic Crystals"
+  journal: "Progress in Electromagnetics Research B"
+  volume: 55
+  start: "169"
+  year: 2013
+  doi: "10.2528/PIERB13081201"
+references:
+  - type: article
+    authors:
+      - family-names: "Alagappan"
+        given-names: "G."
+      - family-names: "John"
+        given-names: "S."
+      - family-names: "Li"
+        given-names: "E. P."
+    title: "Macroscopic Response in Active Nonlinear Photonic Crystals"
+    journal: "Opt. Lett."
+    volume: 38
+    start: "3514"
+    year: 2013
+    doi: "10.1364/OL.38.003514"
